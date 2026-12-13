@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">靠岸时钟</string>
+    <string name="channel_name">无线充电即亮</string>
+    <string name="monitor_title">正在等待无线充电</string>
+    <string name="monitor_active">已连接无线充电</string>
+    <string name="monitor_detail">锁屏时接上无线充电，自动显示靠岸时钟</string>
+    <string name="monitor_stop">停止监听</string>
+    <string name="close_clock">退出待机时钟</string>
+    <string name="open_preview">全屏预览</string>
+    <string name="city_choice">表盘城市  ·  %1$s  ›</string>
+    <string name="second_zone_choice">第二时区  ·  %1$s  ›</string>
+    <string name="default_update_feed" translatable="false"></string>
+</resources>
