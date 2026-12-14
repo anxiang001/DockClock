@@ -1,5 +1,7 @@
 # 靠岸时钟 0.0.3
 
+**[下载靠岸时钟 0.0.3 APK](https://github.com/anxiang001/DockClock/releases/download/v0.0.3/DockClock-0.0.3.apk)** · Android 8.0 及以上 · [版本说明与 SHA-256](https://github.com/anxiang001/DockClock/releases/tag/v0.0.3)
+
 靠岸时钟提供各种风格的时钟，适合手机在充电时用作桌面或床头时钟。支持 Android 8.0 及以上版本，23 款表盘均支持横竖屏，并跟随系统的 12 小时或 24 小时制。
 
 ## 各种风格的时钟
@@ -17,7 +19,7 @@
 
 ## 安装和触发
 
-1. 安装交付目录里的 APK。打开「靠岸时钟」，选表盘，点「全屏预览」可直接看效果。待机界面上点一下即可退出。
+1. 下载并安装上方的 APK。打开「靠岸时钟」，选表盘，点「全屏预览」可直接看效果。待机界面上点一下即可退出。
 2. 想在锁屏接上磁吸无线充电器时马上显示时钟，在应用内打开「无线充电即亮」。系统若打开权限列表，选「靠岸时钟」并允许「显示在其他应用上层」，再返回应用。通知可以查看监听状态或停止监听。每次无线充电只会唤出一次，移开充电器会关闭自动打开的时钟。若手机正在使用，时钟会等到锁屏或熄屏。 [Android 后台启动规则](https://developer.android.com/guide/components/activities/secure-bal)
 3. 想用系统控制启动时机，点「系统屏保」，在手机设置里选「靠岸时钟」并设置为充电时启动。接通充电器后让屏幕自行超时。有「仅无线充电」选项的机型可在系统屏保设置里启用。 [Pixel 屏保设置](https://support.google.com/pixelphone/answer/2818748?hl=en) · [三星屏保设置](https://www.samsung.com/ae/support/mobile-devices/how-to-enable-screensaver-on-my-samsung-phone/)
 
