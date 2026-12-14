@@ -8,7 +8,7 @@ import java.util.Locale;
 
 final class ClockPreferences {
     enum Family {
-        APPLE("苹果风格"), SAMSUNG("三星风格"), INDEPENDENT("独立风格"), BEDSIDE("床头风格");
+        APPLE("简约风格"), SAMSUNG("多彩风格"), INDEPENDENT("独立风格"), BEDSIDE("床头风格");
 
         final String title;
 
